@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gestão de Inscrições em Oficinas e Eventos do Campus
 
 Avaliação Paralela de Programação I - IF Baiano, Campus Senhor do Bonfim - Curso Técnico em Informática
@@ -101,3 +102,7 @@ Os dados ficam gravados no arquivo oficinas.json, criado automaticamente na prim
 - Wireframe da interface: docs/wireframe.png (arquivo editável: docs/wireframe.drawio)
 - Diagrama de casos de uso (UML, draw.io): docs/diagrama_casos_de_uso.png (arquivo editável: docs/diagrama_casos_de_uso.drawio)
 - Diagrama de atividades (UML, draw.io): docs/diagrama_atividades.png (arquivo editável: docs/diagrama_atividades.drawio)
+=======
+# Paralela-Programacao
+Repositório destinado à realização e organização da atividade de recuperação da disciplina de Programação I, com o objetivo de demonstrar o aprendizado, a dedicação e o desenvolvimento das habilidades adquiridas ao longo da disciplina.
+>>>>>>> 9751a7b506877db19e5738185caa6c8a09244b9f
